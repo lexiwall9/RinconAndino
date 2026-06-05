@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden-orange mountain fill background to give body to the icon -->
+    <path
+        android:pathData="M27,65 L40,39 L44,44 L54,27 L63,40 L68,41 L81,65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="27"
+                android:endX="81"
+                android:endY="65"
+                android:type="linear">
+                <item android:color="#E07A5F" android:offset="0.0" />
+                <item android:color="#D49A3B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized mountain ridges and folds with shadow/accent -->
+    <path
+        android:pathData="M54,27 L41,65 L67,65 Z"
+        android:fillColor="#30000000" />
+    <path
+        android:pathData="M54,41 L46,65 L62,65 Z"
+        android:fillColor="#15FFFFFF" />
+
+    <!-- Highly polished parchment white outline strokes matching user's image structure -->
+    <!-- Peak outline -->
+    <path
+        android:pathData="M27,65 L40,39 L44,44 L54,27 L63,40 L68,41 L81,65"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FAF6F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Center inner ridge fold stroke -->
+    <path
+        android:pathData="M54,27 L41,65"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FAF6F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Middle inner ridge fold stroke -->
+    <path
+        android:pathData="M54,41 L67,65"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FAF6F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Front small peak stroke -->
+    <path
+        android:pathData="M46,65 L54,51 L62,65"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FAF6F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Base line stroke -->
+    <path
+        android:pathData="M25,65 L83,65"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FAF6F0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

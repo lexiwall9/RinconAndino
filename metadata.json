@@ -1,0 +1,6 @@
+{
+  "name": "Rincón Andino",
+  "description": "Aplicación oficial de Rincón Andino: Reservas, Menú y roles para clientes, recepción, motoristas y administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
