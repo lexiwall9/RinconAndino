@@ -23,6 +23,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
@@ -33,11 +34,9 @@ import com.example.viewmodel.RinconUiEvent
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LoginScreen(
-    state: LoginUiState,
-    onEvent: (RinconUiEvent) -> Unit,
-    onNavigate: (UserRole) -> Unit
-) {
+fun LoginScreen(    state: LoginUiState,
+                    onEvent: (RinconUiEvent) -> Unit,
+                    onNavigate: (UserRole) -> Unit) {
     // Launch standard navigation once isSuccess is true
     LaunchedEffect(state.isSuccess, state.activeRole) {
         if (state.isSuccess && state.activeRole != null) {

@@ -62,16 +62,18 @@ fun RinconNavGraph(
             LoginScreen(
                 state = loginState,
                 onEvent = viewModel::onEvent,
-                onNavigate = { role ->
+                onNavigate = { role: UserRole ->
                     val destination = when (role) {
                         UserRole.CLIENTE -> RinconRoutes.CLIENT_HOME
                         UserRole.RECEPCION -> RinconRoutes.RECEPTION_DASHBOARD
                         UserRole.ADMINISTRADOR -> RinconRoutes.ADMIN_DASHBOARD
                         UserRole.REPARTIDOR -> RinconRoutes.DELIVERY_DASHBOARD
                     }
+
                     navController.navigate(destination) {
-                        // Clear login from backstack so back button from dashboards closes the app or avoids login loop
-                        popUpTo(RinconRoutes.LOGIN) { inclusive = false }
+                        popUpTo(RinconRoutes.LOGIN) {
+                            inclusive = false
+                        }
                     }
                 }
             )
